@@ -1,0 +1,8 @@
+# Scaffolded MCP Server for MindMap Generator
+# Description: Turns bullet-point lists into visual Obsidian mind maps.
+
+def execute():
+    raise NotImplementedError("This skill is pending harvesting and security review.")
+
+if __name__ == "__main__":
+    execute()
